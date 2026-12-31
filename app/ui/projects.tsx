@@ -24,7 +24,7 @@ export default function Projects() {
                     TailwindCSS (estilização) Suas principais funcionalidades são um sistema de cadastro e login com autenticação via NextAuth.js
                     e uma API RESTful integrada ao PostgreSQL usando Prisma ORM (banco de dados relacional)"
                         deploy="https://italk-zeta.vercel.app/"
-                        repo="https://github.com/guilhermevnbraga/AuthConnect"
+                        repo="https://github.com/guilhermevnbraga/iTalk"
                     />
                 </div>
                 <div data-aos="fade-right" data-aos-out="fade-left">
